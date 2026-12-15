@@ -1,0 +1,6 @@
+{
+  "name": "Smart Hospital",
+  "description": "Simple bilingual Smart Hospital app for Science Fair (Vigyan Mela) featuring smart OPD queue tokens, MEWS vitals triage, ward bed tracking, and emergency SOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
